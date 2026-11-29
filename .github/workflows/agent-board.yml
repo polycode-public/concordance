@@ -138,7 +138,7 @@ jobs:
       # board reports, and the kill-switch read (iam-trust-policies/github-deploy-operations.json).
       - name: Configure AWS role via GitHub OIDC
         if: steps.budget-guard.outputs.over-budget == 'false'
-        uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6
+        uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5 # v6
         with:
           role-to-assume: ${{ vars.CONCORDANCE_DEPLOY_ROLE_ARN }}
           aws-region: ${{ env.AWS_REGION }}
